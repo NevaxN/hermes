@@ -1,0 +1,26 @@
+[
+    {
+        "ide": "vscode",
+        "shortcuts": [
+            {
+                "search" : "Ctrl + Shift + F"
+            }
+        ]
+    },
+    {
+        "ide": "intellij",
+        "shortcuts": [
+            {
+                "search" : "Shift + Shift"
+            }
+        ]
+    },
+    {
+        "ide": "eclipse",
+        "shortcuts": [
+            {
+                "search" : "Ctrl + H"
+            }
+        ]
+    }
+]
