@@ -13,6 +13,10 @@ func Commands() (*cobra.Command, error) {
 	var ideName string
 	var lowerIdeName string
 
+	var shortcutName string
+
+	var commandName string
+
 	jData, err := data.ReadData()
 	if(err != nil) {
 		fmt.Println(err.Error())
@@ -45,15 +49,44 @@ func Commands() (*cobra.Command, error) {
 				return
 			}
 
+
+			if shortcutName != "" {
+				for key, value := range shortcuts {
+					if(key == strings.ToLower(shortcutName)){
+						fmt.Printf("%s: %s\n", key, value)
+						return
+					}
+				}
+
+				fmt.Println("No shortcut with this name exists.")
+				return
+			}
+
+			if commandName != "" {
+				for key, value := range shortcuts {
+					if(value == strings.ToLower(commandName)){
+						fmt.Printf("%s: %s\n", key, value)
+						return
+					}
+				}
+
+				fmt.Println("No commands with this pattern were found.")
+				return
+			}
+
 			for key, value := range shortcuts {
 				fmt.Printf("%s: %s\n", key, value)
 			}
+
+			return
 
 		},
 	}
 
 	//Criando flags --
 	cmd.Flags().StringVarP(&ideName, "name", "n", "", "Name of the IDE")
+	cmd.Flags().StringVarP(&shortcutName, "shortcut", "s", "", "Name of the Shortcut")
+	cmd.Flags().StringVarP(&commandName, "command", "c", "", "Name of the Command")
 
 	return cmd, nil
 }

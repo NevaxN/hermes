@@ -3,7 +3,8 @@
         "ide": "vscode",
         "shortcuts": [
             {
-                "search" : "Ctrl + Shift + F"
+                "search" : "ctrl+shift+f",
+                "gotofile" : "ctrl+p"
             }
         ]
     },
@@ -11,7 +12,8 @@
         "ide": "intellij",
         "shortcuts": [
             {
-                "search" : "Shift + Shift"
+                "search" : "shift+shift",
+                "gotofile" : "ctrl+shift+n"
             }
         ]
     },
@@ -19,7 +21,9 @@
         "ide": "eclipse",
         "shortcuts": [
             {
-                "search" : "Ctrl + H"
+                "search" : "ctrl+h",
+                "gotofile" : "ctrl+shift+r"
+
             }
         ]
     }

@@ -10,9 +10,7 @@ import (
 var content []byte
 
 type JSONData struct {
-	//"ide" : "vscode"
 	IDE string `json:"ide"`
-	//"search" : "Ctrl + Shift + F"
 	Shortcuts []map[string]string `json:"shortcuts"`
 }
 
